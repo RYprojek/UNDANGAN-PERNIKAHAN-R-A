@@ -1,574 +1,4 @@
-/* ================= GLOBAL STYLES ================= */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-}
-
-body {
-    background-color: #fff4f6; /* Warna latar belakang pink lembut */
-    color: #4a4a4a;
-    overflow-x: hidden;
-}
-
-.hidden {
-    display: none !important;
-}
-
-/* ================= COVER AWAL ================= */
-#cover {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    z-index: 9999;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: #fff;
-    padding: 20px;
-}
-
-.cover-slideshow {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -2;
-}
-
-.cover-slide {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transition: opacity 1.5s ease-in-out;
-}
-
-.cover-slide.active {
-    opacity: 1;
-}
-
-.cover-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.45);
-    z-index: -1;
-}
-
-.cover-content h1 {
-    font-size: 2.5rem;
-    margin: 10px 0;
-    font-family: 'Playfair Display', serif;
-}
-
-.cover-label, .cover-date {
-    font-size: 0.9rem;
-    letter-spacing: 2px;
-}
-
-.cover-line {
-    width: 60px;
-    height: 2px;
-    background: #fff;
-    margin: 15px auto;
-}
-
-.guest-label {
-    margin-top: 25px;
-    font-size: 0.9rem;
-}
-
-#cover h3 {
-    font-size: 1.5rem;
-    margin: 10px 0 20px 0;
-    color: #fff;
-}
-
-#cover button {
-    background: #ec71ae;
-    color: white;
-    border: none;
-    padding: 12px 30px;
-    font-size: 1rem;
-    border-radius: 30px;
-    cursor: pointer;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-    transition: 0.3s;
-}
-
-#cover button:hover {
-    background: #bc6c25;
-}
-
-/* ================= SECTION UMUM ================= */
-.section {
-    padding: 60px 20px;
-    text-align: center;
-    background: #fff4f6; /* Pink lembut */
-}
-
-.small-title {
-    font-size: 0.75rem;
-    letter-spacing: 3px;
-    color: #888;
-    margin-bottom: 10px;
-}
-
-.section h2 {
-    font-size: 2rem;
-    color: #4a4a4a;
-    font-family: 'Playfair Display', serif;
-    margin-bottom: 15px;
-}
-
-/* ================= HERO SECTION ================= */
-#hero {
-    position: relative;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: #fff;
-}
-
-.hero-bg {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -2;
-}
-
-.hero-slide {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transition: opacity 1.5s ease-in-out;
-}
-
-.hero-slide.active {
-    opacity: 1;
-}
-
-.hero-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.4);
-    z-index: -1;
-}
-
-.hero-content h1 {
-    font-size: 3rem;
-    margin: 10px 0;
-    font-family: 'Playfair Display', serif;
-}
-
-.hero-ornament {
-    font-size: 1.5rem;
-    color: #d4a373;
-    margin: 15px 0;
-}
-
-.hero-desc {
-    max-width: 500px;
-    margin: 0 auto;
-    font-size: 0.95rem;
-    padding: 0 20px;
-}
-
-/* ================= OPENING ================= */
-.opening {
-    background: #ffffff;
-}
-
-.opening p {
-    max-width: 600px;
-    margin: 0 auto;
-    line-height: 1.8;
-    color: #666;
-}
-
-/* ================= MEMPELAI (SAMA RATA) ================= */
-.couple {
-    background: #fff4f6;
-}
-
-.couple-container {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 25px;
-    flex-wrap: wrap;
-    max-width: 900px;
-    margin: 0 auto;
-}
-
-.couple-card {
-    flex: 1;
-    min-width: 280px;
-    max-width: 350px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    background: #ffffff;
-    border: 1px solid #f8d7da;
-    border-radius: 150px 150px 20px 20px;
-    padding: 25px 20px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
-}
-
-.couple-card img {
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-    border-radius: 130px 130px 15px 15px;
-    margin-bottom: 20px;
-}
-
-.couple-card h2 {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
-}
-
-.parent-label {
-    font-size: 0.85rem;
-    color: #888;
-    margin-bottom: 5px;
-}
-
-.parent-name {
-    font-size: 0.95rem;
-    color: #555;
-    line-height: 1.5;
-}
-
-.and-symbol {
-    font-size: 2.5rem;
-    color: #d4a373;
-    font-family: 'Playfair Display', serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-/* ================= DETAIL ACARA ================= */
-.event {
-    background: #ffffff;
-}
-
-.event-card {
-    background: #fff4f6;
-    border: 1px solid #f8d7da;
-    border-radius: 15px;
-    padding: 30px 20px;
-    max-width: 600px;
-    margin: 0 auto;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
-}
-
-.event-item h3 {
-    font-size: 1.4rem;
-    color: #b08968;
-    margin-bottom: 10px;
-    font-family: 'Playfair Display', serif;
-}
-
-.event-item p {
-    margin: 5px 0;
-    color: #555;
-}
-
-.event-divider {
-    width: 50px;
-    height: 1px;
-    background: #d4a373;
-    margin: 25px auto;
-}
-
-/* ================= LOKASI ================= */
-.location {
-    background: #fff4f6;
-}
-
-.location-link {
-    color: #4a4a4a;
-    text-decoration: none;
-    border-bottom: 1px dashed #d4a373;
-}
-
-.btn-maps {
-    display: inline-block;
-    background: #b08968;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 30px;
-    text-decoration: none;
-    margin-top: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    transition: 0.3s;
-}
-
-.btn-maps:hover {
-    background: #9c6c44;
-}
-
-.location-decoration {
-    margin-top: 30px;
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    color: #888;
-}
-
-/* ================= GALERI FOTO ================= */
-.gallery {
-    background: #ffffff;
-}
-
-.gallery-description {
-    color: #777;
-    margin-bottom: 30px;
-    font-size: 0.95rem;
-}
-
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    max-width: 600px;
-    margin: 0 auto;
-}
-
-.g-item {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-}
-
-.g-top {
-    grid-column: span 2;
-    height: 280px;
-}
-
-.g-bottom {
-    grid-column: span 2;
-    height: 280px;
-}
-
-/* ================= UCAPAN & DOA ================= */
-.wishes-section {
-    background: #fff4f6;
-}
-
-.wishes-description {
-    color: #777;
-    margin-bottom: 25px;
-    font-size: 0.95rem;
-}
-
-.wish-form {
-    max-width: 500px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.wish-form input, .wish-form textarea {
-    width: 100%;
-    padding: 12px 15px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    font-size: 0.95rem;
-    outline: none;
-    background: #fff;
-}
-
-.wish-form textarea {
-    height: 120px;
-    resize: vertical;
-}
-
-.wish-form button {
-    background: #b08968;
-    color: white;
-    border: none;
-    padding: 12px;
-    border-radius: 8px;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.wish-form button:hover {
-    background: #9c6c44;
-}
-
-.wishes-list {
-    max-width: 500px;
-    margin: 30px auto 0 auto;
-    text-align: left;
-    max-height: 400px;
-    overflow-y: auto;
-}
-
-.wish-item {
-    background: #ffffff;
-    padding: 15px;
-    border-radius: 8px;
-    margin-bottom: 12px;
-    border: 1px solid #eee;
-}
-
-.wish-item h4 {
-    font-size: 0.95rem;
-    color: #333;
-    margin-bottom: 5px;
-}
-
-.wish-item p {
-    font-size: 0.9rem;
-    color: #666;
-}
-
-/* ================= GIFT & SHIPPING ================= */
-.gift {
-    background: #ffffff;
-}
-
-.gift-desc {
-    max-width: 550px;
-    margin: 0 auto 30px auto;
-    font-size: 0.95rem;
-    color: #666;
-    line-height: 1.6;
-}
-
-.gift-card {
-    background: #fff4f6;
-    border: 1px solid #f8d7da;
-    border-radius: 15px;
-    padding: 25px;
-    max-width: 400px;
-    margin: 0 auto 20px auto;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
-}
-
-.bank-name {
-    font-weight: bold;
-    color: #b08968;
-    font-size: 1.1rem;
-    margin-bottom: 10px;
-}
-
-.rekening-name {
-    font-size: 0.85rem;
-    color: #888;
-}
-
-.rekening-number {
-    font-size: 1.3rem;
-    font-weight: bold;
-    color: #333;
-    margin: 5px 0;
-}
-
-.gift-card h4 {
-    font-size: 0.95rem;
-    color: #555;
-    margin-bottom: 15px;
-}
-
-.gift-card button {
-    background: #d4a373;
-    color: white;
-    border: none;
-    padding: 8px 20px;
-    border-radius: 20px;
-    font-size: 0.85rem;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.gift-card button:hover {
-    background: #bc6c25;
-}
-
-.shipping {
-    background: #fff4f6;
-}
-
-/* ================= PENUTUP ================= */
-.closing {
-    background: #ffffff;
-    padding-bottom: 80px;
-}
-
-.closing p {
-    max-width: 600px;
-    margin: 0 auto;
-    color: #666;
-    line-height: 1.8;
-}
-
-.closing-names {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.2rem;
-    color: #b08968;
-    margin-top: 10px;
-}
-
-/* ================= TOMBOL MUSIK ================= */
-.music-disc {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    width: 45px;
-    height: 45px;
-    background: #b08968;
-    color: white;
-    border: none;
-    border-radius: 50%;
-    font-size: 1.2rem;
-    cursor: pointer;
-    z-index: 999;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    animation: rotateDisc 4s linear infinite;
-}
-
-@keyframes rotateDisc {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
-}
-
-.music-disc.paused {
-    animation-play-state: paused;
-    background: #888;
-}* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -694,7 +124,7 @@ body {
 
 .cover-content button {
     border: 1px solid white;
-    background: #ef7c9e; /* Warna pink elegan */
+    background: #b86b82 !important;
     color: white;
     padding: 13px 30px;
     border-radius: 30px;
@@ -705,7 +135,7 @@ body {
 }
 
 .cover-content button:hover {
-    background: #e67a9a; /* Warna pink sedikit lebih gelap saat disentuh */
+    background: #9e556b !important;
     filter: brightness(1.05);
 }
 
@@ -812,7 +242,7 @@ body {
 }
 
 .hero-ornament {
-    color: #d77f9e;
+    color: #b86b82;
     font-size: 18px;
     margin-bottom: 18px;
     text-shadow: 0 2px 6px rgba(0,0,0,0.5);
@@ -853,7 +283,7 @@ body {
 .small-title {
     font-size: 11px;
     letter-spacing: 3px;
-    color: #c66f91;
+    color: #b86b82;
     margin-bottom: 18px;
 }
 
@@ -870,11 +300,12 @@ body {
 .couple-container {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     flex-wrap: nowrap;
-    gap: 24px;
+    gap: 12px;
     max-width: 820px;
     margin: 20px auto 0;
+    padding: 0 10px;
 }
 
 .couple-card {
@@ -916,12 +347,14 @@ body {
 
 .and-symbol {
     font-size: 40px;
-    color: #d77f9e;
+    color: #b86b82;
     font-style: italic;
     flex-shrink: 0;
+    display: flex;
+    align-items: center;
 }
 
-/* ================= GALERI FOTO (2 KOLOM + LANDSCAPE ATAS & BAWAH) ================= */
+/* ================= GALERI FOTO ================= */
 .gallery {
     background: #fff7f0;
     padding: 80px 16px;
@@ -939,7 +372,7 @@ body {
 
 .gallery-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 kolom untuk foto tengah */
+    grid-template-columns: repeat(2, 1fr);
     gap: 12px;
     max-width: 750px;
     margin: 0 auto;
@@ -959,21 +392,18 @@ body {
     transform: scale(1.02);
 }
 
-/* Foto landscape di paling atas (membentang 2 kolom penuh) */
 .g-top {
     grid-column: span 2;
     height: 380px;
     object-position: center !important;
 }
 
-/* Foto landscape di paling bawah (membentang 2 kolom penuh) */
 .g-bottom {
     grid-column: span 2;
     height: 380px;
     object-position: center !important;
 }
 
-/* Penyesuaian khusus foto cowok sendiri agar posisi wajah naik ke atas */
 .g-cowok {
     object-position: top 20% center !important;
 }
@@ -996,7 +426,7 @@ body {
     font-size: 23px;
     font-weight: normal;
     margin-bottom: 12px;
-    color: #c66f91;
+    color: #b86b82;
 }
 
 .event-item p {
@@ -1026,12 +456,12 @@ body {
 .location-link {
     color: #684653;
     text-decoration: none;
-    border-bottom: 2px dashed #c66f91;
+    border-bottom: 2px dashed #b86b82;
     transition: color 0.3s ease, border-color 0.3s ease;
 }
 
 .location-link:hover {
-    color: #c66f91;
+    color: #b86b82;
     border-bottom-color: #684653;
 }
 
@@ -1042,7 +472,7 @@ body {
 .btn-maps {
     display: inline-block;
     margin-top: 22px;
-    background: #c66f91;
+    background: #b86b82;
     color: #ffffff;
     text-decoration: none;
     padding: 13px 30px;
@@ -1050,12 +480,12 @@ body {
     font-size: 15px;
     font-weight: bold;
     letter-spacing: 0.5px;
-    box-shadow: 0 4px 10px rgba(198, 111, 145, 0.3);
+    box-shadow: 0 4px 10px rgba(184, 107, 130, 0.3);
     transition: background 0.3s ease, transform 0.1s ease, filter 0.3s ease;
 }
 
 .btn-maps:hover {
-    background: #d98da9;
+    background: #9e556b;
     filter: brightness(1.05);
 }
 
@@ -1067,7 +497,7 @@ body {
     margin-top: 30px;
     font-size: 24px;
     font-style: italic;
-    color: #c66f91;
+    color: #b86b82;
 }
 
 /* ================= UCAPAN ================= */
@@ -1110,7 +540,7 @@ body {
     padding: 14px;
     border: none;
     border-radius: 30px;
-    background: #c66f91;
+    background: #b86b82;
     color: white;
     font-family: inherit;
     font-size: 15px;
@@ -1119,7 +549,7 @@ body {
 }
 
 .wish-form button:hover {
-    background: #d98da9;
+    background: #9e556b;
     filter: brightness(1.05);
 }
 
@@ -1150,7 +580,7 @@ body {
 
 .wish-card h4 {
     font-size: 16px;
-    color: #c66f91;
+    color: #b86b82;
     margin-bottom: 6px;
 }
 
@@ -1191,7 +621,7 @@ body {
 }
 
 .bank-name {
-    color: #c66f91;
+    color: #b86b82;
     font-weight: bold;
     letter-spacing: 2px;
     font-size: 16px;
@@ -1221,7 +651,7 @@ body {
 #alamatHadiah {
     font-size: 15px;
     font-weight: bold;
-    color: #ec79a5;
+    color: #684653;
     margin: 10px 0 18px;
     line-height: 1.6;
     word-break: break-all;
@@ -1229,7 +659,7 @@ body {
 }
 
 .gift-card button {
-    background: #c66f91;
+    background: #b86b82;
     color: white;
     border: none;
     border-radius: 30px;
@@ -1240,7 +670,7 @@ body {
 }
 
 .gift-card button:hover {
-    background: #d98da9;
+    background: #9e556b;
     filter: brightness(1.05);
 }
 
@@ -1254,7 +684,7 @@ body {
 }
 
 .closing-names {
-    color: #c66f91;
+    color: #b86b82;
     margin-top: 20px;
     font-size: 32px;
 }
@@ -1269,7 +699,7 @@ body {
     height: 45px;
     padding: 0;
     border-radius: 50%;
-    background: #d98ca5;
+    background: #b86b82;
     border: 3px solid #f5d6df;
     color: white;
     align-items: center;
@@ -1320,34 +750,35 @@ body {
         font-size: 15px;
     }
 
-    /* Kartu Mempelai Sejajar di HP */
+    /* Kartu Mempelai Sejajar Berdampingan di HP */
     .couple-container {
-        gap: 10px;
+        gap: 8px;
+        flex-wrap: nowrap !important;
     }
 
     .couple-card {
-        padding: 12px;
+        padding: 10px;
     }
 
     .couple-card img {
-        height: 170px;
-        margin-bottom: 12px;
+        height: 160px;
+        margin-bottom: 10px;
     }
 
     .couple-card h2 {
-        font-size: 18px;
+        font-size: 16px;
     }
 
     .parent-label {
-        font-size: 11px;
+        font-size: 10px;
     }
 
     .parent-name {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .and-symbol {
-        font-size: 26px;
+        font-size: 22px;
     }
 
     /* Penyesuaian Galeri di HP */
