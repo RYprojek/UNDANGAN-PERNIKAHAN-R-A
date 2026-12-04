@@ -1,4 +1,574 @@
+/* ================= GLOBAL STYLES ================= */
 * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fff4f6; /* Warna latar belakang pink lembut */
+    color: #4a4a4a;
+    overflow-x: hidden;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ================= COVER AWAL ================= */
+#cover {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+.cover-slideshow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+}
+
+.cover-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.cover-slide.active {
+    opacity: 1;
+}
+
+.cover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+.cover-content h1 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+    font-family: 'Playfair Display', serif;
+}
+
+.cover-label, .cover-date {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.cover-line {
+    width: 60px;
+    height: 2px;
+    background: #fff;
+    margin: 15px auto;
+}
+
+.guest-label {
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+#cover h3 {
+    font-size: 1.5rem;
+    margin: 10px 0 20px 0;
+    color: #fff;
+}
+
+#cover button {
+    background: #ec71ae;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#cover button:hover {
+    background: #bc6c25;
+}
+
+/* ================= SECTION UMUM ================= */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+    background: #fff4f6; /* Pink lembut */
+}
+
+.small-title {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.section h2 {
+    font-size: 2rem;
+    color: #4a4a4a;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+/* ================= HERO SECTION ================= */
+#hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+}
+
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin: 10px 0;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero-ornament {
+    font-size: 1.5rem;
+    color: #d4a373;
+    margin: 15px 0;
+}
+
+.hero-desc {
+    max-width: 500px;
+    margin: 0 auto;
+    font-size: 0.95rem;
+    padding: 0 20px;
+}
+
+/* ================= OPENING ================= */
+.opening {
+    background: #ffffff;
+}
+
+.opening p {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* ================= MEMPELAI (SAMA RATA) ================= */
+.couple {
+    background: #fff4f6;
+}
+
+.couple-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.couple-card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #ffffff;
+    border: 1px solid #f8d7da;
+    border-radius: 150px 150px 20px 20px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.couple-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 130px 130px 15px 15px;
+    margin-bottom: 20px;
+}
+
+.couple-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.parent-label {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.parent-name {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.and-symbol {
+    font-size: 2.5rem;
+    color: #d4a373;
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================= DETAIL ACARA ================= */
+.event {
+    background: #ffffff;
+}
+
+.event-card {
+    background: #fff4f6;
+    border: 1px solid #f8d7da;
+    border-radius: 15px;
+    padding: 30px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.event-item h3 {
+    font-size: 1.4rem;
+    color: #b08968;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.event-item p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.event-divider {
+    width: 50px;
+    height: 1px;
+    background: #d4a373;
+    margin: 25px auto;
+}
+
+/* ================= LOKASI ================= */
+.location {
+    background: #fff4f6;
+}
+
+.location-link {
+    color: #4a4a4a;
+    text-decoration: none;
+    border-bottom: 1px dashed #d4a373;
+}
+
+.btn-maps {
+    display: inline-block;
+    background: #b08968;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.btn-maps:hover {
+    background: #9c6c44;
+}
+
+.location-decoration {
+    margin-top: 30px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #888;
+}
+
+/* ================= GALERI FOTO ================= */
+.gallery {
+    background: #ffffff;
+}
+
+.gallery-description {
+    color: #777;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.g-item {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.g-top {
+    grid-column: span 2;
+    height: 280px;
+}
+
+.g-bottom {
+    grid-column: span 2;
+    height: 280px;
+}
+
+/* ================= UCAPAN & DOA ================= */
+.wishes-section {
+    background: #fff4f6;
+}
+
+.wishes-description {
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+.wish-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.wish-form input, .wish-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    outline: none;
+    background: #fff;
+}
+
+.wish-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.wish-form button {
+    background: #b08968;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.wish-form button:hover {
+    background: #9c6c44;
+}
+
+.wishes-list {
+    max-width: 500px;
+    margin: 30px auto 0 auto;
+    text-align: left;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.wish-item {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #eee;
+}
+
+.wish-item h4 {
+    font-size: 0.95rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.wish-item p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* ================= GIFT & SHIPPING ================= */
+.gift {
+    background: #ffffff;
+}
+
+.gift-desc {
+    max-width: 550px;
+    margin: 0 auto 30px auto;
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.gift-card {
+    background: #fff4f6;
+    border: 1px solid #f8d7da;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.bank-name {
+    font-weight: bold;
+    color: #b08968;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.rekening-name {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.rekening-number {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #333;
+    margin: 5px 0;
+}
+
+.gift-card h4 {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.gift-card button {
+    background: #d4a373;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gift-card button:hover {
+    background: #bc6c25;
+}
+
+.shipping {
+    background: #fff4f6;
+}
+
+/* ================= PENUTUP ================= */
+.closing {
+    background: #ffffff;
+    padding-bottom: 80px;
+}
+
+.closing p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #666;
+    line-height: 1.8;
+}
+
+.closing-names {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #b08968;
+    margin-top: 10px;
+}
+
+/* ================= TOMBOL MUSIK ================= */
+.music-disc {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    background: #b08968;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: rotateDisc 4s linear infinite;
+}
+
+@keyframes rotateDisc {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.music-disc.paused {
+    animation-play-state: paused;
+    background: #888;
+}* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -124,7 +694,7 @@ body {
 
 .cover-content button {
     border: 1px solid white;
-    background: #c66f91;
+    background: #ef7c9e; /* Warna pink elegan */
     color: white;
     padding: 13px 30px;
     border-radius: 30px;
@@ -135,7 +705,7 @@ body {
 }
 
 .cover-content button:hover {
-    background: #d98da9;
+    background: #e67a9a; /* Warna pink sedikit lebih gelap saat disentuh */
     filter: brightness(1.05);
 }
 
@@ -651,7 +1221,7 @@ body {
 #alamatHadiah {
     font-size: 15px;
     font-weight: bold;
-    color: #684653;
+    color: #ec79a5;
     margin: 10px 0 18px;
     line-height: 1.6;
     word-break: break-all;
