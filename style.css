@@ -817,3 +817,101 @@ body {
         font-size: 18px;
     }
 }
+/* ================= RESPONSIF KHUSUS HP ================= */
+@media (max-width: 600px) {
+    .section {
+        padding: 50px 12px;
+    }
+
+    .cover-content h1,
+    .hero-content h1 {
+        font-size: 34px !important;
+    }
+
+    .cover-content h3 {
+        font-size: 16px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .section p,
+    .opening p,
+    .closing p,
+    .gift-desc {
+        font-size: 14px;
+    }
+
+    /* Kartu Mempelai Sejajar Rapi di HP */
+    .couple-container {
+        gap: 6px;
+        flex-wrap: nowrap !important;
+        padding: 0 4px;
+    }
+
+    .couple-card {
+        padding: 10px 6px;
+    }
+
+    .couple-card img {
+        height: 140px; /* Ukuran tinggi foto disesuaikan agar proporsional di layar HP kecil */
+        margin-bottom: 8px;
+        border-radius: 70px 70px 8px 8px;
+    }
+
+    .couple-card h2 {
+        font-size: 14px; /* Ukuran nama diperkecil sedikit agar muat sejajar */
+        margin-bottom: 6px;
+    }
+
+    .parent-label {
+        font-size: 9px;
+    }
+
+    .parent-name {
+        font-size: 10px;
+        line-height: 1.3;
+    }
+
+    .and-symbol {
+        font-size: 20px;
+        margin: 0 2px;
+    }
+
+    /* Penyesuaian Galeri di HP */
+    .gallery-container {
+        gap: 8px;
+    }
+
+    .gallery-container .g-item {
+        height: 220px;
+    }
+
+    .g-top,
+    .g-bottom {
+        height: 200px;
+    }
+
+    /* Lokasi & Kartu di HP */
+    .location h2 {
+        font-size: 20px;
+    }
+
+    .event-card,
+    .gift-card {
+        padding: 20px 14px;
+    }
+
+    .rekening-number {
+        font-size: 17px;
+    }
+
+    .music-disc {
+        right: 15px;
+        bottom: 15px;
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+}
