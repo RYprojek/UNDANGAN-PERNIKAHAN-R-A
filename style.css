@@ -1,4 +1,4 @@
-* {
+- {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -316,13 +316,14 @@ body {
     background: #fffafb;
     border: 1px solid #f0bfd0;
     border-radius: 12px;
+    overflow: hidden; /* Menyembunyikan bagian luar bingkai */
 }
 
 .couple-card img {
     width: 100%;
-    height: 300px;
-    object-fit: cover;
-    object-position: top center;
+    height: 380px;
+    object-fit: cover; /* Mengisi penuh bingkai tanpa menyisakan garis abu-abu di pinggir */
+    object-position: center bottom; /* Menjaga posisi kaki agar tetap terlihat di bawah */
     border-radius: 160px 160px 10px 10px;
     margin-bottom: 18px;
     display: block;
@@ -724,100 +725,7 @@ body {
     to { transform: rotate(360deg); }
 }
 
-/* ================= RESPONSIF KHUSUS HP ================= */
-@media (max-width: 600px) {
-    .section {
-        padding: 60px 16px;
-    }
-
-    .cover-content h1,
-    .hero-content h1 {
-        font-size: 40px !important;
-    }
-
-    .cover-content h3 {
-        font-size: 18px;
-    }
-
-    .section h2 {
-        font-size: 26px;
-    }
-
-    .section p,
-    .opening p,
-    .closing p,
-    .gift-desc {
-        font-size: 15px;
-    }
-
-    /* Kartu Mempelai Sejajar Berdampingan di HP */
-    .couple-container {
-        gap: 8px;
-        flex-wrap: nowrap !important;
-    }
-
-    .couple-card {
-        padding: 10px;
-    }
-
-    .couple-card img {
-        height: 160px;
-        margin-bottom: 10px;
-    }
-
-    .couple-card h2 {
-        font-size: 16px;
-    }
-
-    .parent-label {
-        font-size: 10px;
-    }
-
-    .parent-name {
-        font-size: 11px;
-    }
-
-    .and-symbol {
-        font-size: 22px;
-    }
-
-    /* Penyesuaian Galeri di HP */
-    .gallery-container {
-        gap: 8px;
-    }
-
-    .gallery-container .g-item {
-        height: 250px;
-    }
-
-    .g-top,
-    .g-bottom {
-        height: 220px;
-    }
-
-    /* Lokasi & Kartu di HP */
-    .location h2 {
-        font-size: 22px;
-    }
-
-    .event-card,
-    .gift-card {
-        padding: 25px 16px;
-    }
-
-    .rekening-number {
-        font-size: 19px;
-    }
-
-    .music-disc {
-        right: 15px;
-        bottom: 15px;
-        width: 42px;
-        height: 42px;
-        font-size: 18px;
-    }
-}
-/* ================= RESPONSIF KHUSUS HP ================= */
+/* ================= RESPONSIF KHUSUS HP (ANDROID / LAYAR KECIL) ================= */
 @media (max-width: 600px) {
     .section {
         padding: 50px 12px;
@@ -843,7 +751,7 @@ body {
         font-size: 14px;
     }
 
-    /* Kartu Mempelai Sejajar Rapi di HP */
+    /* Kartu Mempelai Sejajar Rapi di HP & Foto Full Tanpa Garis Abu-abu */
     .couple-container {
         gap: 6px;
         flex-wrap: nowrap !important;
@@ -852,16 +760,19 @@ body {
 
     .couple-card {
         padding: 10px 6px;
+        overflow: hidden;
     }
 
     .couple-card img {
-        height: 140px; /* Ukuran tinggi foto disesuaikan agar proporsional di layar HP kecil */
+        height: 220px !important;
+        object-fit: cover !important; /* Mengisi penuh tanpa menyisakan garis putih/abu-abu */
+        object-position: center bottom !important; /* Menjaga agar bagian kaki tetap terlihat */
         margin-bottom: 8px;
-        border-radius: 70px 70px 8px 8px;
+        border-radius: 80px 80px 8px 8px;
     }
 
     .couple-card h2 {
-        font-size: 14px; /* Ukuran nama diperkecil sedikit agar muat sejajar */
+        font-size: 14px;
         margin-bottom: 6px;
     }
 
@@ -913,10 +824,5 @@ body {
         width: 42px;
         height: 42px;
         font-size: 18px;
-    }
-}
-@media (max-width: 600px) {
-    .couple-card img {
-        height: 130px !important;
     }
 }
